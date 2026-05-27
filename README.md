@@ -1,25 +1,22 @@
 # Hi, I'm Marie Lou 👋
 
-**MS Computer Science @ NYU Courant** | Data Engineer & ML Engineer
-
-I build end-to-end data pipelines and ML systems - from ingestion to insight.
-Currently exploring roles in **Data Engineering**, **ML Engineering** and **Software Engineering**.
+**Software Engineer + AI** · MS Computer Science @ NYU Courant
+I build backend systems, full-stack applications, and production-grade AI workflows - from REST APIs to deployed cloud infrastructure.
+Currently at **Effexoft** building agentic AI pipelines using the Anthropic Claude API.
 
 ---
 
-## 🔧 What I work with
+## 🔧 What I Work With
 
-**Data Engineering**
-`Python` `SQL` `Apache Spark` `Airflow` `dbt` `Snowflake` `BigQuery`
+**Languages** · Python, JavaScript, TypeScript, Java, C++, Bash
 
-**Cloud & DevOps**
-`AWS` `GCP` `Azure` `Docker` `Kubernetes` `OpenShift` `Tekton`
+**Frontend & Backend** · React.js, Flask, FastAPI, Node.js, REST APIs
 
-**ML & AI**
-`PyTorch` `TensorFlow` `scikit-learn` `Transformers` `LangChain` `Hugging Face`
+**AI / ML** · Anthropic Claude API, LangChain, RAG, PyTorch, TensorFlow
 
-**Databases**
-`PostgreSQL` `MySQL` `Cassandra` `MongoDB`
+**Cloud & DevOps** · AWS, GCP, Docker, Kubernetes, Terraform, GitHub Actions, CI/CD
+
+**Data Engineering** · Apache Spark, Airflow, dbt, Kafka, Snowflake, PostgreSQL, MongoDB
 
 ---
 
@@ -27,15 +24,14 @@ Currently exploring roles in **Data Engineering**, **ML Engineering** and **Soft
 
 | Project | Description | Stack |
 |---|---|---|
-| [Enhanced Satellite Operations](https://github.com/mlray27/RBDA_Enhanced_Satellite_Operations) | NASA telemetry ETL + anomaly detection, cut fuel usage by 15% | Spark, PySpark, AWS S3, scikit-learn |
-| [Cloud ML Defense Pipeline](https://github.com/mlray27/Evaluating-Adversarial-Attacks-and-Defense-Overheads-A-Kubeflow-Based-Computational-Analysis) | End-to-end ELT with full CI/CD on GCP | Airflow, Kubeflow, Snowflake, dbt, GKE |
-| [Vision SSM Research](https://github.com/rdaggs/vim_ssm_cv24) | Improved Vision Mamba & MambaVision — 74.55% Top-1 on CIFAR-100 | PyTorch, CIFAR-100, NYU HPC |
+| [⚡ ResumeIQ](https://resumeiq-ecru.vercel.app/) | AI-powered resume analyzer — scores fit, rewrites bullets, ATS tips. Live. | React.js, Flask, Gemini AI, Terraform, AWS, Docker |
+| Cloud ML Defense Pipeline | End-to-end ELT with full CI/CD on GCP | Airflow, Kubeflow, Snowflake, dbt, GKE |
+| Products Microservice | Production-grade REST API, 96% test coverage, full CI/CD | Flask, PostgreSQL, Docker, Kubernetes, Tekton |
 
 ---
 
-## 📬 Let's connect
+## 📬 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-marie--lou-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/marie-lou-panthagani/)
-[![Email](https://img.shields.io/badge/Email-marieloup.mlp%40gmail.com-red?style=flat&logo=gmail)](mailto:marieloup.mlp@gmail.com)
-
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-marie--lou--panthagani-blue?style=flat&logo=linkedin)](https://linkedin.com/in/marie-lou-panthagani)
+[![Email](https://img.shields.io/badge/Email-marieloup.mlp@gmail.com-red?style=flat&logo=gmail)](mailto:marieloup.mlp@gmail.com)
+[![ResumeIQ](https://img.shields.io/badge/Live%20Project-ResumeIQ-purple?style=flat)](https://resumeiq-ecru.vercel.app/)
