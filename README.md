@@ -1,4 +1,4 @@
-# Hi, I'm Marie Lou 👋
+# Hi, I'm Marie Lou 
 
 **Software Engineer + AI** · MS Computer Science @ NYU Courant
 I build backend systems, full-stack applications, and production-grade AI workflows - from REST APIs to deployed cloud infrastructure.
@@ -6,7 +6,7 @@ Currently at **Effexoft** building agentic AI pipelines using the Anthropic Clau
 
 ---
 
-## 🔧 What I Work With
+## What I Work With
 
 **Languages** · Python, JavaScript, TypeScript, Java, C++, Bash
 
@@ -30,7 +30,7 @@ Currently at **Effexoft** building agentic AI pipelines using the Anthropic Clau
 
 ---
 
-## 📬 Let's Connect
+## Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-marie--lou--panthagani-blue?style=flat&logo=linkedin)](https://linkedin.com/in/marie-lou-panthagani)
 [![Email](https://img.shields.io/badge/Email-marieloup.mlp@gmail.com-red?style=flat&logo=gmail)](mailto:marieloup.mlp@gmail.com)
