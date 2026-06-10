@@ -20,11 +20,11 @@ Currently at **Effexoft** building agentic AI pipelines using the Anthropic Clau
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description | Stack |
 |---|---|---|
-| [⚡ ResumeIQ](https://resumeiq-ecru.vercel.app/) | AI-powered resume analyzer — scores fit, rewrites bullets, ATS tips. Live. | React.js, Flask, Gemini AI, Terraform, AWS, Docker |
+| [ResumeIQ](https://resumeiq-ecru.vercel.app/) | AI-powered resume analyzer — scores fit, rewrites bullets, ATS tips. Live. | React.js, Flask, Gemini AI, Terraform, AWS, Docker |
 | Cloud ML Defense Pipeline | End-to-end ELT with full CI/CD on GCP | Airflow, Kubeflow, Snowflake, dbt, GKE |
 | Products Microservice | Production-grade REST API, 96% test coverage, full CI/CD | Flask, PostgreSQL, Docker, Kubernetes, Tekton |
 
